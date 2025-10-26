@@ -26,7 +26,7 @@ import { getFileByPath } from '../../../uploads/getFileByPath.js'
 import { createLocalReq } from '../../../utilities/createLocalReq.js'
 import { createOperation } from '../create.js'
 
-type BaseOptions<TSlug extends CollectionSlug, TSelect extends SelectType> = {
+interface BaseOptions<TSlug extends CollectionSlug, TSelect extends SelectType> {
   /**
    * the Collection slug to operate against.
    */

@@ -15,7 +15,7 @@ import { createLocalReq } from '../../../utilities/createLocalReq.js'
 import { deleteOperation } from '../delete.js'
 import { deleteByIDOperation } from '../deleteByID.js'
 
-export type BaseOptions<TSlug extends CollectionSlug, TSelect extends SelectType> = {
+export interface BaseOptions<TSlug extends CollectionSlug, TSelect extends SelectType> {
   /**
    * the Collection slug to operate against.
    */

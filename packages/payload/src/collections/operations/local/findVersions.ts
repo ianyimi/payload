@@ -16,7 +16,7 @@ import { APIError } from '../../../errors/index.js'
 import { createLocalReq } from '../../../utilities/createLocalReq.js'
 import { findVersionsOperation } from '../findVersions.js'
 
-export type Options<TSlug extends CollectionSlug> = {
+export interface Options<TSlug extends CollectionSlug> {
   /**
    * the Collection slug to operate against.
    */

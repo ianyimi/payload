@@ -22,7 +22,7 @@ import { APIError } from '../../../errors/index.js'
 import { createLocalReq } from '../../../utilities/createLocalReq.js'
 import { findOperation } from '../find.js'
 
-export type Options<TSlug extends CollectionSlug, TSelect extends SelectType> = {
+export interface Options<TSlug extends CollectionSlug, TSelect extends SelectType> {
   /**
    * the Collection slug to operate against.
    */

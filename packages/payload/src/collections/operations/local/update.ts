@@ -24,7 +24,7 @@ import { createLocalReq } from '../../../utilities/createLocalReq.js'
 import { updateOperation } from '../update.js'
 import { updateByIDOperation } from '../updateByID.js'
 
-export type BaseOptions<TSlug extends CollectionSlug, TSelect extends SelectType> = {
+export interface BaseOptions<TSlug extends CollectionSlug, TSelect extends SelectType> {
   /**
    * Whether the current update should be marked as from autosave.
    * `versions.drafts.autosave` should be specified.

@@ -1278,6 +1278,32 @@ export { findVersionsOperation } from './collections/operations/findVersions.js'
 export { restoreVersionOperation } from './collections/operations/restoreVersion.js'
 export { updateOperation } from './collections/operations/update.js'
 export { updateByIDOperation } from './collections/operations/updateByID.js'
+
+// Re-export Local API operation Options types for external consumption (e.g., plugins)
+export type {
+  CountOptions,
+  CreateOptions,
+  DeleteOptions,
+  DuplicateOptions,
+  FindOptions,
+  FindByIDOptions,
+  FindDistinctOptions,
+  FindVersionByIDOptions,
+  FindVersionsOptions,
+  RestoreVersionOptions,
+  UpdateOptions,
+  FindGlobalOptions,
+  FindGlobalVersionByIDOptions,
+  FindGlobalVersionsOptions,
+  RestoreGlobalVersionOptions,
+  UpdateGlobalOptions,
+  ForgotPasswordOptions,
+  LoginOptions,
+  ResetPasswordOptions,
+  UnlockOptions,
+  VerifyEmailOptions,
+}
+
 export { buildConfig } from './config/build.js'
 export {
   type ClientConfig,

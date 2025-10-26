@@ -16,10 +16,10 @@ import type { CreateLocalReqOptions } from '../../../utilities/createLocalReq.js
 import { APIError, createLocalReq } from '../../../index.js'
 import { findDistinctOperation } from '../findDistinct.js'
 
-export type Options<
+export interface Options<
   TSlug extends CollectionSlug,
   TField extends keyof DataFromCollectionSlug<TSlug>,
-> = {
+> {
   /**
    * the Collection slug to operate against.
    */

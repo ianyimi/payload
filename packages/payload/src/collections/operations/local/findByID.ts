@@ -20,11 +20,11 @@ import { APIError } from '../../../errors/index.js'
 import { createLocalReq } from '../../../utilities/createLocalReq.js'
 import { type FindByIDArgs, findByIDOperation } from '../findByID.js'
 
-export type Options<
+export interface Options<
   TSlug extends CollectionSlug,
   TDisableErrors extends boolean,
   TSelect extends SelectType,
-> = {
+> extends Pick<FindByIDArgs, 'flattenLocales'> {
   /**
    * the Collection slug to operate against.
    */
@@ -117,7 +117,7 @@ export type Options<
    * If you set `overrideAccess` to `false`, you can pass a user to use against the access control checks.
    */
   user?: Document
-} & Pick<FindByIDArgs, 'flattenLocales'>
+}
 
 export async function findByIDLocal<
   TSlug extends CollectionSlug,
